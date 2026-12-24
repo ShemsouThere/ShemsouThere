@@ -1,16 +1,13 @@
-## Hi there 👋
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg">
+  <img src="assets/wave-light.svg" width="100%" alt="The Mechanic. Line drawing of a great wave, a mountain, birds and a moon.">
+</picture>
+</p>
 
-<!--
-**ShemsouThere/ShemsouThere** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/topo-dark.svg">
+  <img src="assets/topo-light.svg" width="100%" alt="Contour map lines">
+</picture>
+</p>
